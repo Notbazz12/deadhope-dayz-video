@@ -1,0 +1,20 @@
+{
+  "name": "deadhope-dayz-video",
+  "version": "1.0.0",
+  "description": "Animated 1080p showcase trailer and join guide for DEADHOPE / DEER ISLE / EVENTS / LATAM > EUA (DayZ) built with Remotion + Edge Neural TTS.",
+  "private": false,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts DeadHopeShowcase out/DEADHOPE_Trailer_Y_Guia_Unirse.mp4"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.286",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
