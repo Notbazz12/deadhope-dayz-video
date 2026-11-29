@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "serverIp": "164.152.122.87",
+  "gamePort": 2302,
+  "queryPort": 2303,
+  "mods": [
+    {
+      "id": "1559212036",
+      "name": "CF (Community Framework)"
+    },
+    {
+      "id": "1602372402",
+      "name": "DeerIsle V5.9"
+    },
+    {
+      "id": "2545327648",
+      "name": "Dabs Framework"
+    },
+    {
+      "id": "2291785308",
+      "name": "DayZ-Expansion-Core"
+    },
+    {
+      "id": "2572328470",
+      "name": "DayZ-Expansion-Market"
+    },
+    {
+      "id": "2792982069",
+      "name": "DayZ-Expansion-AI"
+    },
+    {
+      "id": "2443122116",
+      "name": "SNAFU Weapons"
+    },
+    {
+      "id": "3354033672",
+      "name": "Snafu Ammoboxes"
+    },
+    {
+      "id": "2143128974",
+      "name": "Advanced Weapon Scopes"
+    },
+    {
+      "id": "1797720064",
+      "name": "WindstridesClothingPack"
+    },
+    {
+      "id": "2663169692",
+      "name": "MMG Military Gear"
+    },
+    {
+      "id": "2950964578",
+      "name": "MMG Civilian Clothing"
+    },
+    {
+      "id": "2852243529",
+      "name": "CJ187-ImmersiveNVG"
+    },
+    {
+      "id": "3633802307",
+      "name": "Waraeger Zryachiy Set"
+    },
+    {
+      "id": "1832448183",
+      "name": "FlipTransport"
+    },
+    {
+      "id": "2714183642",
+      "name": "DNA Keycards"
+    },
+    {
+      "id": "2303554682",
+      "name": "Dogtags"
+    },
+    {
+      "id": "3672471146",
+      "name": "BS Patrol Helicopter"
+    },
+    {
+      "id": "1623711988",
+      "name": "VanillaPlusPlusMap"
+    },
+    {
+      "id": "1828439124",
+      "name": "VPPAdminTools"
+    },
+    {
+      "id": "2049002856",
+      "name": "MuchCarKey"
+    },
+    {
+      "id": "2147610525",
+      "name": "Armored Vehicle Pack"
+    },
+    {
+      "id": "3148097484",
+      "name": "MBM_CanAm"
+    },
+    {
+      "id": "3354681846",
+      "name": "MaharlikaPH_Boats"
+    },
+    {
+      "id": "3411055412",
+      "name": "MaharlikaPH_Cars"
+    },
+    {
+      "id": "3419019141",
+      "name": "MBM_HondaCRF450R"
+    },
+    {
+      "id": "3443311258",
+      "name": "CarPack"
+    },
+    {
+      "id": "3453337558",
+      "name": "MBM_SuzukiGSXR750"
+    },
+    {
+      "id": "3665840738",
+      "name": "MBM_HarleyDavidsonFatBoy"
+    },
+    {
+      "id": "3680676962",
+      "name": "ArmadaCarpackConfigs"
+    },
+    {
+      "id": "3556131153",
+      "name": "RaG_Core"
+    },
+    {
+      "id": "2878980498",
+      "name": "RaG_BaseItems"
+    },
+    {
+      "id": "3173739565",
+      "name": "RA Base Building"
+    },
+    {
+      "id": "2800461252",
+      "name": "Vending Machine"
+    },
+    {
+      "id": "3442752056",
+      "name": "Vehicle Cover"
+    },
+    {
+      "id": "3594596641",
+      "name": "Enable Inventory In Vehicle"
+    },
+    {
+      "id": "3848177369",
+      "name": "DAOF (Zeus Game Master)"
+    },
+    {
+      "id": "3847813996",
+      "name": "DEADHOPE"
+    }
+  ]
+}
